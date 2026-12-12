@@ -1,0 +1,16 @@
+﻿Файл,Число столбцов,Число записей,Корректных записей,Некорректных записей,Есть заголовок,Столбец даты,Минимальная дата,Максимальная дата,Дат другого формата,Всего пустых полей,Пропуски по столбцам,Статус,"Размер загруженного файла, МБ"
+adv_view_history.csv,3,7552651,7552651,0,Нет,created_at,2025-11-29,2026-09-29,0,0,,Успешно,513.75
+advertising_ids.csv,2,1478243,1478243,0,Нет,created_at,2025-07-01,2026-09-29,0,1,id: 1,Успешно,95.88
+device_code.csv,7,275265,275265,0,Нет,created_at,2025-09-09,2026-09-29,0,795715,accepted_at: 265085 | accepted_by_user_id: 265085 | used_at: 265545,Успешно,35.2
+devices.csv,12,2381480,2381480,0,Нет,last_seen,0001-01-01,0001-01-01,0,12667420,user_id: 265971 | device_identifier: 1379292 | device_name: 1379289 | client_type: 1375294 | os: 1375295 | brand: 1379289 | fcm_push_token: 1565755 | hms_push_token: 2381480 | push_tokens_updated_at: 1565755,Успешно,384.3
+proxy_user_connection_logs.csv,5,340966,340966,0,Нет,created_at,2026-03-02,2026-09-29,0,312301,subscribe_id: 312301,Успешно,24.85
+sessions.csv,9,3053671,3053671,0,Нет,created_at,2025-04-15,2026-09-29,0,3053656,device_id: 10 | revoked_at: 3053641 | user_agent: 5,Успешно,668.02
+transactions.csv,8,124863,124863,0,Нет,created_at,2025-04-17,2026-09-29,0,53139,payment_link: 53139,Успешно,76.56
+user_connection_logs_02_26.csv,5,1317322,1317322,0,Да,created_at,2026-02-01,2026-02-28,0,1288742,subscribe_id: 1288742,Успешно,136.71
+user_connection_logs_03_04_26.csv,5,1506150,1506150,0,Да,created_at,2026-03-01,2026-04-30,0,1232569,subscribe_id: 1232569,Успешно,157.57
+user_connection_logs_05_26.csv,5,997914,997914,0,Да,created_at,2026-05-01,2026-05-31,0,719904,subscribe_id: 719904,Успешно,104.93
+user_connection_logs_06_26.csv,5,2425983,2425983,0,Да,created_at,2026-06-01,2026-06-30,0,2036096,subscribe_id: 2036096,Успешно,253.84
+user_connection_logs_07_26.csv,5,3295038,3295038,0,Да,created_at,2026-07-01,2026-07-31,0,2886646,subscribe_id: 2886646,Успешно,344.32
+user_connection_logs_08_26.csv,5,5248691,5248691,0,Да,created_at,2026-08-01,2026-08-31,0,4764048,subscribe_id: 4764048,Успешно,549.06
+user_connection_logs_09_26.csv,5,7959312,7959312,0,Да,created_at,2026-09-01,2026-09-29,0,7155339,subscribe_id: 7155339,Успешно,836.35
+users.csv,23,1844880,1844880,0,Нет,created_at,2024-11-21,2026-09-29,0,18487796,name: 1844880 | email: 1 | password: 1836997 | deleted_at: 1807707 | trial_used_at: 1822683 | remna_id: 324781 | remna_short_id: 324781 | referrer_user_id: 1844299 | dashamail_id: 1574897 | segment_id: 1574911 | ga4_client_id: 1842099 | appmetrica_device_id: 1844880 | appmetrica_profile_id: 1844880,Успешно,299.77

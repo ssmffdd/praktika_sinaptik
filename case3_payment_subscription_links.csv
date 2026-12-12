@@ -1,0 +1,18 @@
+﻿Тип,Проверка,Всего записей,Некорректных записей,Пустых ID,Повторных ID,Есть заголовок,Совпадает с этапом 0.5,Пустых ссылок,Найденных связей,Ссылок без соответствия,Несовпадений пользователей
+Таблица,product.csv,5,0.0,0.0,0.0,Нет,True,,,,
+Таблица,product_periods.csv,4,0.0,0.0,0.0,Нет,True,,,,
+Таблица,payment_providers.csv,4,0.0,0.0,0.0,Нет,True,,,,
+Таблица,product_trial.csv,1,0.0,0.0,0.0,Нет,True,,,,
+Таблица,orders.csv,136006,0.0,0.0,0.0,Нет,True,,,,
+Таблица,transactions.csv,124863,0.0,0.0,0.0,Нет,True,,,,
+Таблица,subscribe.csv,69968,0.0,0.0,0.0,Нет,True,,,,
+Связь,orders.csv.product_id → product.csv.id,136006,,,,,,0.0,136006.0,0.0,
+Связь,orders.csv.period_id → product_periods.csv.id,136006,,,,,,204.0,135802.0,0.0,
+Связь,orders.csv.provider_id → payment_providers.csv.id,136006,,,,,,149.0,135857.0,0.0,
+Связь,transactions.csv.order_id → orders.csv.id,124863,,,,,,0.0,124863.0,0.0,
+Связь,subscribe.csv.order_id → orders.csv.id,69968,,,,,,0.0,69968.0,0.0,
+Связь,subscribe.csv.product_id → product.csv.id,69968,,,,,,0.0,69968.0,0.0,
+Связь,subscribe.csv.next_product_id → product.csv.id,69968,,,,,,69784.0,184.0,0.0,
+Связь,subscribe.csv.next_period_id → product_periods.csv.id,69968,,,,,,69786.0,182.0,0.0,
+Связь,product_trial.csv.product_id → product.csv.id,1,,,,,,0.0,1.0,0.0,
+Согласованность,subscribe.user_id = orders.user_id при совпадении order_id,69968,,,,,,,69939.0,,29.0
